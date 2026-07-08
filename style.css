@@ -1,0 +1,101 @@
+
+ body {
+    margin: 0;
+    overflow: hidden;
+    font-family: sans-serif;
+
+    background: linear-gradient(
+        to bottom,
+        #9ed8ff 0%,
+        #6fc2f5 25%,
+        #4aa9dc 50%,
+        #2d84b6 75%,
+        #1d5e88 100%
+    );
+}
+  canvas { display: block; }
+  .info {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 4px #000;
+    z-index: 10;
+    cursor: pointer;
+  }
+
+
+/* Estilo general para ambos botones */
+.boton{
+
+    padding:12px 22px;
+
+    border:1px solid rgba(255,255,255,.35);
+    border-radius:18px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+
+    color:white;
+
+    font-size:16px;
+    font-weight:bold;
+    letter-spacing:.5px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.18),
+        inset 0 1px 1px rgba(255,255,255,.45);
+
+    transition:all .35s ease;
+}
+
+.boton:hover{
+
+    background:rgba(255,255,255,.28);
+
+    border-color:rgba(255,255,255,.6);
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.25),
+        0 0 20px rgba(180,230,255,.45),
+        inset 0 1px 2px rgba(255,255,255,.5);
+
+    transform:translateY(-2px) scale(1.05);
+
+}
+
+.boton:active{
+
+    transform:translateY(1px) scale(.98);
+
+}
+
+
+
+.contenedor-botones{
+
+    position:absolute;
+
+    top:50px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    gap:18px;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:100;
+
+}
